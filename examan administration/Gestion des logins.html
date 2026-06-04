@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><title>Gestion des logins</title></head>
+<body>
+  <h1>Gestion des utilisateurs</h1>
+  <form method="POST" action="/cgi-bin/login.py">
+    <input type="hidden" name="action" value="add">
+    <input type="text" name="username" placeholder="Nom d'utilisateur" required="">
+    <button type="submit">Ajouter</button>
+  </form>
+  <br>
+  <form method="POST" action="/cgi-bin/login.py">
+    <button type="submit">Afficher la liste</button>
+  </form>
+<h2>Liste des utilisateurs :</h2><ul>
+  <li>hayfa</li>
+  <li>adam</li>
+  <li>nader</li>
+</ul>
+
+</body></html>
